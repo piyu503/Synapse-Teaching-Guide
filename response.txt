@@ -1,0 +1,12 @@
+Welcome to Sigma Web Development Course! I see you've watched two introductory videos (#1 and #2) and are now wondering about the type of course it is.
+
+The content of the course is taught in the introductory videos, specifically:
+
+* In Video #1: "Installing VS Code & How Websites Work", which starts at 0.0 seconds and ends at 9.56 seconds.
+	+ At this timestamp, you can find the text "In today's video..." and the instructor mentions that they will be taking you from zero and making you a profitable web developer.
+* In Video #2: "Your First HTML Website", which starts at 9.56 seconds and ends at 10.56 seconds.
+	+ At this timestamp, you can find the text "...very good course" and the instructor continues to emphasize that they will be teaching you from zero.
+
+You can refer to these videos for more information about the course structure and content.
+
+If you have any other questions related to the Sigma Web Development Course, feel free to ask!

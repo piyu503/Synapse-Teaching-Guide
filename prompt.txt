@@ -1,0 +1,7 @@
+
+I am teaching web development in my Sigma web development course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+[{"number":"#2 ","title":"Your First HTML Website  Sigma Web Development Course .mp3","start":9.56,"end":10.56,"text":" This course is very..."},{"number":"#1 ","title":"Installing VS Code & How Websites Work  Sigma Web Development Course .mp3","start":9.56,"end":10.56,"text":" This course is very..."},{"number":"#2 ","title":"Your First HTML Website  Sigma Web Development Course .mp3","start":0.0,"end":9.56,"text":" In today's video, we will start Sigma Web Development course.  Like the video with high energy  because in this video, I will take you from zero  and make you a profitable web developer."},{"number":"#1 ","title":"Installing VS Code & How Websites Work  Sigma Web Development Course .mp3","start":0.0,"end":9.56,"text":" In today's video, we will start Sigma Web Development course.  Like the video with high energy  because in this video, I will take you from zero  and make you a profitable web developer."}]
+-------------------
+"which type of course it is "
+User asked this question related to course .You have to answer where the content is taught in which video(and at what timestamp).and guide the user to particular video.
+if user asked unrelated question tell him that you can answer only related to course
